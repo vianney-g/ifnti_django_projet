@@ -9,6 +9,7 @@ from .models import (
     Offre,
     Stage,
     TuteurEntreprise,
+    Convention,
 )
 
 
@@ -55,3 +56,10 @@ class CandidatureAdmin(admin.ModelAdmin):
 @admin.register(Stage)
 class StageAdmin(admin.ModelAdmin):
     list_display = ["sujet", "candidature", "tuteur_entreprise", "enseignant_referent"]
+
+
+@admin.register(Convention)
+class ConventionAdmin(admin.ModelAdmin):
+    list_display = ["numero", "classe", "date_signature"]
+    list_filter = ["numero"]
+    search_fields = ["numero"]
