@@ -4,6 +4,7 @@ from .models import Candidature, Offre
 
 
 class OffreForm(forms.ModelForm):
+    template_name="stages/formulaires/formulaire.html"
     class Meta:
         model = Offre
         fields = (
